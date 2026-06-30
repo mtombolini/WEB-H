@@ -6,9 +6,6 @@
   <meta name="description" content="Portafolio profesional de Maximiliano Tombolini, Software Engineer y consultor tecnológico.">
   <meta name="color-scheme" content="dark light">
   <title>Maximiliano Tombolini — Software Engineer</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -17,8 +14,8 @@
   <header class="site-header" id="site-header">
     <nav class="navbar container" aria-label="Navegación principal">
       <a class="brand" href="#inicio" aria-label="Ir al inicio">
-        <span class="brand-mark" aria-hidden="true">MT</span>
-        <span class="brand-copy">Maximiliano <strong>Tombolini</strong></span>
+        <span class="brand-name">Maximiliano Tombolini</span>
+        <span class="brand-role">Software Engineer</span>
       </a>
 
       <div class="nav-links" id="nav-links">
@@ -32,178 +29,143 @@
       </div>
 
       <div class="nav-actions">
-        <button class="icon-button theme-toggle" id="theme-toggle" type="button" aria-label="Cambiar a modo claro" title="Cambiar tema">
-          <svg class="sun-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.42 1.42M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.42-1.42M17.66 6.34l1.41-1.41"/></svg>
+        <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Cambiar a modo claro">
+          <svg class="sun-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
           <svg class="moon-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.3 15.4A9 9 0 0 1 8.6 3.7 9 9 0 1 0 20.3 15.4Z"/></svg>
         </button>
         <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="nav-links">
-          <span></span><span></span><span></span>
+          <span></span><span></span>
         </button>
       </div>
     </nav>
   </header>
 
   <main id="main-content">
-    <section class="hero section" id="inicio">
-      <div class="hero-glow glow-one" aria-hidden="true"></div>
-      <div class="hero-glow glow-two" aria-hidden="true"></div>
-      <div class="container hero-grid">
-        <div class="hero-content reveal">
-          <div class="eyebrow"><span class="status-dot"></span> Disponible para nuevos desafíos</div>
-          <h1>Software Engineer <span class="gradient-text">& Technology Consultant</span></h1>
+    <section class="hero" id="inicio">
+      <div class="container hero-layout">
+        <div class="hero-main reveal">
+          <p class="overline">Software · Sistemas · Datos</p>
+          <h1>Software Engineer<br>& Technology<br>Consultant</h1>
           <p class="hero-lead">Desarrollo soluciones digitales, automatizaciones e integraciones que conectan software, datos y negocio.</p>
           <div class="hero-actions">
-            <a class="button button-primary" href="#proyectos">Ver proyectos <span aria-hidden="true">→</span></a>
-            <a class="button button-secondary" href="#contacto">Hablemos</a>
-          </div>
-          <div class="hero-proof" aria-label="Áreas de especialización">
-            <span>Full Stack</span><i></i><span>APIs & Automation</span><i></i><span>Data & BI</span>
+            <a class="button button-solid" href="#proyectos">Ver proyectos</a>
+            <a class="button button-plain" href="#contacto">Contacto <span aria-hidden="true">↗</span></a>
           </div>
         </div>
 
-        <div class="hero-visual reveal" aria-label="Panel de capacidades profesionales">
-          <div class="dashboard-window">
-            <div class="window-bar">
-              <div class="window-dots" aria-hidden="true"><span></span><span></span><span></span></div>
-              <span>solution_overview.app</span>
-              <span class="window-status">LIVE</span>
-            </div>
-            <div class="dashboard-body">
-              <div class="metric-row">
-                <article class="metric-card">
-                  <span class="metric-icon code-icon">&lt;/&gt;</span>
-                  <span class="metric-label">Delivery</span>
-                  <strong>End-to-end</strong>
-                </article>
-                <article class="metric-card">
-                  <span class="metric-icon api-icon">API</span>
-                  <span class="metric-label">Integración</span>
-                  <strong>Connected</strong>
-                </article>
-                <article class="metric-card">
-                  <span class="metric-icon data-icon">↗</span>
-                  <span class="metric-label">Impacto</span>
-                  <strong>Medible</strong>
-                </article>
-              </div>
-              <div class="chart-card">
-                <div class="chart-header"><div><span>Valor generado</span><strong>Soluciones que escalan</strong></div><span class="trend">+ enfoque</span></div>
-                <div class="chart-area" aria-hidden="true">
-                  <div class="chart-grid"></div>
-                  <svg viewBox="0 0 500 150" preserveAspectRatio="none"><defs><linearGradient id="areaGradient" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#6d5dfc" stop-opacity=".42"/><stop offset="100%" stop-color="#18c9c9" stop-opacity="0"/></linearGradient></defs><path class="area" d="M0 135 C45 125,60 100,100 110 S155 78,200 89 S260 45,310 68 S365 38,405 42 S455 18,500 20 L500 150 L0 150Z"/><path class="line" d="M0 135 C45 125,60 100,100 110 S155 78,200 89 S260 45,310 68 S365 38,405 42 S455 18,500 20"/></svg>
-                </div>
-              </div>
-              <div class="system-row">
-                <div><span class="pulse"></span><p><strong>Sistemas integrados</strong><small>Software · Datos · Negocio</small></p></div>
-                <span class="system-check">✓ Operativo</span>
-              </div>
-            </div>
-          </div>
-          <div class="floating-chip chip-top"><span>⚡</span> Automation ready</div>
-          <div class="floating-chip chip-bottom"><span>✓</span> Business focused</div>
-        </div>
+        <aside class="hero-aside reveal" aria-label="Áreas de trabajo">
+          <p class="aside-label">Áreas de trabajo</p>
+          <ul>
+            <li><span>01</span><div><strong>Desarrollo full stack</strong><small>Productos web mantenibles y claros.</small></div></li>
+            <li><span>02</span><div><strong>Integración de sistemas</strong><small>APIs, datos y procesos conectados.</small></div></li>
+            <li><span>03</span><div><strong>Automatización</strong><small>Menos fricción, más capacidad operativa.</small></div></li>
+            <li><span>04</span><div><strong>Consultoría tecnológica</strong><small>Decisiones técnicas con criterio de negocio.</small></div></li>
+          </ul>
+          <div class="availability"><span></span> Disponible para nuevos proyectos</div>
+        </aside>
       </div>
-      <a class="scroll-cue" href="#perfil" aria-label="Continuar a la sección perfil"><span>Descubrir</span><i></i></a>
+      <div class="container hero-foot"><span>Portafolio / 2026</span><a href="#perfil">Continuar ↓</a></div>
     </section>
 
-    <section class="section profile-section" id="perfil">
-      <div class="container profile-grid">
-        <div class="section-heading reveal">
-          <span class="section-kicker">01 / Perfil</span>
-          <h2>Tecnología con criterio, <span>construida para aportar valor.</span></h2>
-        </div>
-        <div class="profile-copy reveal">
-          <p class="large-copy">Perfil orientado al desarrollo full stack, arquitectura de soluciones, automatización de procesos, integración de sistemas vía API, análisis de datos y consultoría tecnológica.</p>
-          <p>Combino criterio técnico con entendimiento de negocio para construir soluciones útiles, escalables y mantenibles.</p>
-          <div class="profile-pill-row"><span>Arquitectura</span><span>Producto</span><span>Consultoría</span></div>
+    <section class="section" id="perfil">
+      <div class="container section-grid">
+        <header class="section-header reveal"><span class="section-number">01</span><p>Perfil</p></header>
+        <div class="profile-content reveal">
+          <h2>Construyo tecnología útil para problemas reales.</h2>
+          <div class="two-columns">
+            <p>Perfil orientado al desarrollo full stack, arquitectura de soluciones, automatización de procesos, integración de sistemas vía API, análisis de datos y consultoría tecnológica.</p>
+            <p>Combino criterio técnico con entendimiento de negocio para construir soluciones útiles, escalables y mantenibles.</p>
+          </div>
         </div>
       </div>
     </section>
 
-    <section class="section muted-section" id="ventajas">
-      <div class="container">
-        <div class="section-title-row reveal">
-          <div><span class="section-kicker">02 / Cómo aporto valor</span><h2>Ventajas diferenciales</h2></div>
-          <p>Una mirada integral para transformar necesidades complejas en soluciones digitales claras.</p>
-        </div>
-        <div class="value-grid">
-          <article class="feature-card reveal"><span class="card-number">01</span><div class="feature-icon">◎</div><h3>Visión técnica + negocio</h3><p>Capacidad de traducir problemas operacionales en soluciones tecnológicas concretas.</p><div class="card-line"></div></article>
-          <article class="feature-card reveal"><span class="card-number">02</span><div class="feature-icon">◇</div><h3>Desarrollo end-to-end</h3><p>Desde levantamiento y diseño hasta implementación, integración y despliegue.</p><div class="card-line"></div></article>
-          <article class="feature-card reveal"><span class="card-number">03</span><div class="feature-icon">↗</div><h3>Automatización y datos</h3><p>Uso de software, APIs y análisis para reducir trabajo manual y mejorar decisiones.</p><div class="card-line"></div></article>
-          <article class="feature-card reveal"><span class="card-number">04</span><div class="feature-icon">△</div><h3>Mentalidad consultiva</h3><p>Comunicación clara con stakeholders, foco en impacto y priorización pragmática.</p><div class="card-line"></div></article>
+    <section class="section section-tinted" id="ventajas">
+      <div class="container section-grid">
+        <header class="section-header reveal"><span class="section-number">02</span><p>Cómo aporto valor</p></header>
+        <div class="section-content">
+          <h2 class="reveal">Ventajas diferenciales</h2>
+          <div class="value-grid">
+            <article class="value-item reveal"><span>01</span><h3>Visión técnica + negocio</h3><p>Traduzco problemas operacionales en soluciones tecnológicas concretas.</p></article>
+            <article class="value-item reveal"><span>02</span><h3>Desarrollo end-to-end</h3><p>Desde el levantamiento y diseño hasta la implementación, integración y despliegue.</p></article>
+            <article class="value-item reveal"><span>03</span><h3>Automatización y datos</h3><p>Uso software, APIs y análisis para reducir trabajo manual y mejorar decisiones.</p></article>
+            <article class="value-item reveal"><span>04</span><h3>Mentalidad consultiva</h3><p>Comunicación clara, foco en impacto y priorización pragmática.</p></article>
+          </div>
         </div>
       </div>
     </section>
 
     <section class="section" id="experiencia">
-      <div class="container">
-        <div class="section-title-row reveal">
-          <div><span class="section-kicker">03 / Experiencia</span><h2>Capacidades que conectan</h2></div>
-          <p>Experiencia multidisciplinaria para acompañar el ciclo completo de una solución.</p>
-        </div>
-        <div class="experience-list">
-          <article class="experience-item reveal"><span class="experience-index">01</span><div><h3>Consultoría Tecnológica</h3><p>Desarrollo de soluciones de software, arquitectura, integración de sistemas y entendimiento de necesidades de negocio.</p></div><span class="experience-tag">Strategy & Tech</span></article>
-          <article class="experience-item reveal"><span class="experience-index">02</span><div><h3>Desarrollo Full Stack</h3><p>Aplicaciones web, APIs, bases de datos, despliegue y buenas prácticas de desarrollo.</p></div><span class="experience-tag">Web & APIs</span></article>
-          <article class="experience-item reveal"><span class="experience-index">03</span><div><h3>Datos y Business Intelligence</h3><p>Reportes, análisis de información, automatización de procesos y apoyo a la toma de decisiones.</p></div><span class="experience-tag">Data & BI</span></article>
-          <article class="experience-item reveal"><span class="experience-index">04</span><div><h3>Emprendimiento / SaaS</h3><p>Construcción de productos tecnológicos enfocados en problemas operacionales reales.</p></div><span class="experience-tag">Product</span></article>
+      <div class="container section-grid">
+        <header class="section-header reveal"><span class="section-number">03</span><p>Experiencia</p></header>
+        <div class="section-content">
+          <h2 class="reveal">Experiencia multidisciplinaria.</h2>
+          <div class="experience-list">
+            <article class="experience-item reveal"><span class="item-number">01</span><h3>Consultoría Tecnológica</h3><p>Arquitectura, integración de sistemas, automatización y entendimiento de necesidades de negocio.</p><small>Strategy / Tech</small></article>
+            <article class="experience-item reveal"><span class="item-number">02</span><h3>Desarrollo Full Stack</h3><p>Aplicaciones web, APIs, bases de datos, despliegue y buenas prácticas de desarrollo.</p><small>Web / APIs</small></article>
+            <article class="experience-item reveal"><span class="item-number">03</span><h3>Datos y BI</h3><p>Reportes, análisis de información, automatización y apoyo a la toma de decisiones.</p><small>Data / BI</small></article>
+            <article class="experience-item reveal"><span class="item-number">04</span><h3>Emprendimiento / SaaS</h3><p>Construcción de productos tecnológicos para problemas operacionales reales.</p><small>Product</small></article>
+          </div>
         </div>
       </div>
     </section>
 
-    <section class="section projects-section" id="proyectos">
-      <div class="container">
-        <div class="section-title-row reveal">
-          <div><span class="section-kicker">04 / Proyectos</span><h2>Soluciones en acción</h2></div>
-          <p>Proyectos donde convergen ingeniería, análisis y objetivos de negocio.</p>
-        </div>
-        <div class="projects-grid">
-          <article class="project-card project-featured reveal"><div class="project-visual sota-visual"><div class="mini-browser"><div class="mini-sidebar"></div><div class="mini-main"><div class="mini-bars"><i></i><i></i><i></i><i></i><i></i></div><div class="mini-stats"><span></span><span></span><span></span></div></div></div><span class="project-type">SaaS · Supply Chain</span></div><div class="project-content"><span class="project-count">Proyecto 01</span><h3>Plataforma de abastecimiento inteligente / SOTA</h3><p>Software para apoyar decisiones de compra, demanda, inventario y proveedores.</p><div class="tech-row"><span>Python</span><span>FastAPI</span><span>Data Analytics</span></div><button class="detail-link" type="button" data-project="SOTA">Ver detalle <span>↗</span></button></div></article>
-          <article class="project-card reveal"><div class="project-visual api-visual"><div class="api-nodes"><span>ERP</span><i></i><span>API</span><i></i><span>WEB</span></div><span class="project-type">Integration</span></div><div class="project-content"><span class="project-count">Proyecto 02</span><h3>Aplicación web integrada a ERP vía API</h3><p>Monitoreo de demanda en tiempo real y recomendaciones operacionales.</p><div class="tech-row"><span>REST API</span><span>SQL</span><span>JavaScript</span></div><button class="detail-link" type="button" data-project="Integración ERP">Ver detalle <span>↗</span></button></div></article>
-          <article class="project-card reveal"><div class="project-visual automation-visual"><div class="automation-ring"><span>↻</span></div><div class="automation-lines"><i></i><i></i><i></i></div><span class="project-type">Automation</span></div><div class="project-content"><span class="project-count">Proyecto 03</span><h3>Automatización de ventas e inventario</h3><p>Procesos automáticos para detectar oportunidades, quiebres y sobrestock.</p><div class="tech-row"><span>Python</span><span>ETL</span><span>Automation</span></div><button class="detail-link" type="button" data-project="Automatización">Ver detalle <span>↗</span></button></div></article>
-          <article class="project-card reveal"><div class="project-visual bi-visual"><div class="bi-donut"></div><div class="bi-legend"><i></i><i></i><i></i></div><span class="project-type">Business Intelligence</span></div><div class="project-content"><span class="project-count">Proyecto 04</span><h3>Dashboards de Business Intelligence</h3><p>Reportes ejecutivos para ventas, inventario, finanzas y gestión.</p><div class="tech-row"><span>BI</span><span>SQL</span><span>Data Viz</span></div><button class="detail-link" type="button" data-project="Business Intelligence">Ver detalle <span>↗</span></button></div></article>
+    <section class="section section-tinted" id="proyectos">
+      <div class="container section-grid">
+        <header class="section-header reveal"><span class="section-number">04</span><p>Proyectos</p></header>
+        <div class="section-content">
+          <h2 class="reveal">Trabajo seleccionado</h2>
+          <div class="projects-list">
+            <article class="project-row reveal"><span class="project-index">01</span><div class="project-main"><p class="project-category">Supply Chain / SaaS</p><h3>Plataforma de abastecimiento inteligente — SOTA</h3><p>Software para apoyar decisiones de compra, demanda, inventario y proveedores.</p><div class="tech-list"><span>Python</span><span>FastAPI</span><span>Data Analytics</span></div></div><button class="detail-link" type="button" data-project="SOTA" aria-label="Ver detalle de SOTA">↗</button></article>
+            <article class="project-row reveal"><span class="project-index">02</span><div class="project-main"><p class="project-category">Integración / Operaciones</p><h3>Aplicación web integrada a ERP vía API</h3><p>Monitoreo de demanda en tiempo real y recomendaciones operacionales.</p><div class="tech-list"><span>REST API</span><span>SQL</span><span>JavaScript</span></div></div><button class="detail-link" type="button" data-project="Integración ERP" aria-label="Ver detalle de Integración ERP">↗</button></article>
+            <article class="project-row reveal"><span class="project-index">03</span><div class="project-main"><p class="project-category">Automatización / Datos</p><h3>Análisis automático de ventas e inventario</h3><p>Procesos automáticos para detectar oportunidades, quiebres y sobrestock.</p><div class="tech-list"><span>Python</span><span>ETL</span><span>Automation</span></div></div><button class="detail-link" type="button" data-project="Automatización" aria-label="Ver detalle de Automatización">↗</button></article>
+            <article class="project-row reveal"><span class="project-index">04</span><div class="project-main"><p class="project-category">Business Intelligence</p><h3>Dashboards de gestión</h3><p>Reportes ejecutivos para ventas, inventario, finanzas y gestión.</p><div class="tech-list"><span>BI</span><span>SQL</span><span>Data Viz</span></div></div><button class="detail-link" type="button" data-project="Business Intelligence" aria-label="Ver detalle de Business Intelligence">↗</button></article>
+          </div>
         </div>
       </div>
     </section>
 
     <section class="section" id="stack">
-      <div class="container stack-layout">
-        <div class="stack-intro reveal"><span class="section-kicker">05 / Stack</span><h2>Herramientas para construir <span>de punta a punta.</span></h2><p>Selecciono tecnología con criterio práctico: según el problema, el contexto y la capacidad de mantenerla en el tiempo.</p></div>
-        <div class="stack-content reveal">
-          <h3>Tecnologías</h3>
-          <div class="badge-cloud"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Python</span><span>FastAPI</span><span>React / Next.js</span><span>SQL</span><span>Supabase</span><span>Git / GitHub</span><span>APIs REST</span><span>BI / Data Analytics</span><span>Docker</span></div>
-          <div class="ux-block"><h3>UX/UI aplicado al desarrollo</h3><div class="skill-list"><span><i>✓</i> Diseño responsive</span><span><i>✓</i> Jerarquía visual</span><span><i>✓</i> Componentización</span><span><i>✓</i> Accesibilidad básica</span><span><i>✓</i> Experiencia de usuario</span><span><i>✓</i> Prototipado rápido</span><span><i>✓</i> Interfaces limpias</span><span><i>✓</i> Microinteracciones</span></div></div>
+      <div class="container section-grid">
+        <header class="section-header reveal"><span class="section-number">05</span><p>Stack</p></header>
+        <div class="section-content stack-content">
+          <h2 class="reveal">Herramientas, no adornos.</h2>
+          <p class="stack-intro reveal">Selecciono la tecnología según el problema, el contexto y la capacidad de mantenerla en el tiempo.</p>
+          <div class="stack-block reveal"><h3>Tecnologías</h3><div class="badge-cloud"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Python</span><span>FastAPI</span><span>React / Next.js</span><span>SQL</span><span>Supabase</span><span>Git / GitHub</span><span>APIs REST</span><span>BI / Data Analytics</span><span>Docker</span></div></div>
+          <div class="stack-block reveal"><h3>UX/UI aplicado</h3><div class="skills-grid"><span>Diseño responsive</span><span>Jerarquía visual</span><span>Componentización</span><span>Accesibilidad básica</span><span>Experiencia de usuario</span><span>Prototipado rápido</span><span>Interfaces limpias</span><span>Microinteracciones</span></div></div>
         </div>
       </div>
     </section>
 
-    <section class="section insight-section" id="insight">
-      <div class="container">
-        <div class="insight-card reveal" id="insight-card">
-          <div class="insight-meta"><span class="insight-symbol">“</span><div><span class="section-kicker">API pública / Live</span><h2>Builder quote</h2></div></div>
-          <div class="insight-body" aria-live="polite" aria-busy="false">
-            <blockquote id="quote-text">Las grandes soluciones nacen cuando la tecnología entiende el problema correcto.</blockquote>
-            <p id="quote-author">— Insight local</p>
-          </div>
-          <button class="button button-secondary insight-button" id="new-insight" type="button"><span class="refresh-icon">↻</span> Cargar nuevo insight</button>
+    <section class="section section-tinted" id="insight">
+      <div class="container section-grid">
+        <header class="section-header reveal"><span class="section-number">API</span><p>Insight del día</p></header>
+        <div class="insight-content reveal" id="insight-card">
+          <p class="api-state">Datos obtenidos desde una API pública</p>
+          <div class="insight-body" aria-live="polite" aria-busy="false"><blockquote id="quote-text">Las grandes soluciones nacen cuando la tecnología entiende el problema correcto.</blockquote><p id="quote-author">— Insight local</p></div>
+          <button class="text-button" id="new-insight" type="button"><span class="refresh-icon">↻</span> Cargar otro insight</button>
         </div>
       </div>
     </section>
 
     <section class="section contact-section" id="contacto">
-      <div class="container contact-layout">
-        <div class="contact-copy reveal"><span class="section-kicker">06 / Contacto</span><h2>Construyamos algo <span>que importe.</span></h2><p>¿Tienes un desafío de software, datos o automatización? Conversemos sobre el problema y la mejor forma de resolverlo.</p><div class="social-links"><a href="https://linkedin.com/in/tu-usuario" target="_blank" rel="noopener noreferrer">LinkedIn <span>↗</span></a><a href="https://github.com/tu-usuario" target="_blank" rel="noopener noreferrer">GitHub <span>↗</span></a><a href="mailto:maximiliano@email.com">Email <span>↗</span></a></div></div>
-        <form class="contact-form reveal" id="contact-form">
-          <div class="form-row"><label>Nombre<input type="text" name="name" placeholder="Tu nombre" required></label><label>Empresa<input type="text" name="company" placeholder="Tu empresa"></label></div>
-          <label>Correo<input type="email" name="email" placeholder="nombre@empresa.com" required></label>
-          <label>Mensaje<textarea name="message" rows="5" placeholder="Cuéntame brevemente sobre tu desafío..." required></textarea></label>
-          <button class="button button-primary submit-button" type="submit"><span>Preparar mensaje</span><i aria-hidden="true">→</i></button>
-          <div class="form-success" id="form-success" role="status" aria-live="polite"><span>✓</span><p><strong>Mensaje preparado correctamente.</strong> Puedes contactar a Maximiliano por LinkedIn, GitHub o correo.</p></div>
-        </form>
+      <div class="container section-grid">
+        <header class="section-header reveal"><span class="section-number">06</span><p>Contacto</p></header>
+        <div class="contact-layout">
+          <div class="contact-copy reveal"><h2>Conversemos.</h2><p>Si tienes un desafío de software, datos o automatización, cuéntame el contexto y vemos cómo abordarlo.</p><div class="social-links"><a href="https://linkedin.com/in/tu-usuario" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a><a href="https://github.com/tu-usuario" target="_blank" rel="noopener noreferrer">GitHub ↗</a><a href="mailto:maximiliano@email.com">Email ↗</a></div></div>
+          <form class="contact-form reveal" id="contact-form">
+            <div class="form-row"><label>Nombre<input type="text" name="name" placeholder="Tu nombre" required></label><label>Empresa<input type="text" name="company" placeholder="Tu empresa"></label></div>
+            <label>Correo<input type="email" name="email" placeholder="nombre@empresa.com" required></label>
+            <label>Mensaje<textarea name="message" rows="5" placeholder="Cuéntame brevemente sobre tu desafío" required></textarea></label>
+            <button class="button button-solid submit-button" type="submit"><span>Preparar mensaje</span><i aria-hidden="true">→</i></button>
+            <div class="form-success" id="form-success" role="status" aria-live="polite"><span>✓</span><p><strong>Mensaje preparado correctamente.</strong> Puedes contactar a Maximiliano por LinkedIn, GitHub o correo.</p></div>
+          </form>
+        </div>
       </div>
     </section>
   </main>
 
-  <footer class="site-footer"><div class="container footer-inner"><a class="brand" href="#inicio"><span class="brand-mark">MT</span><span class="brand-copy">Maximiliano <strong>Tombolini</strong></span></a><p>Software · Datos · Negocio</p><span>© <span id="current-year"></span> — Construido con intención.</span></div></footer>
+  <footer class="site-footer"><div class="container footer-inner"><p>Maximiliano Tombolini</p><p>Software Engineer & Technology Consultant</p><p>© <span id="current-year"></span></p></div></footer>
 
   <div class="toast" id="project-toast" role="status" aria-live="polite"><span>↗</span><p><strong>Vista demostrativa</strong><small id="toast-text">Detalle del proyecto</small></p></div>
   <script src="script.js"></script>

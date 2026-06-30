@@ -1,6 +1,6 @@
 # Portafolio profesional — Maximiliano Tombolini
 
-Sitio web personal para presentar el perfil de Maximiliano Tombolini como **Software Engineer, Full Stack Developer y Consultor Tecnológico**. El proyecto fue desarrollado exclusivamente con HTML, CSS y JavaScript puro, sin frameworks ni backend.
+Sitio web personal para presentar el perfil de Maximiliano Tombolini como **Software Engineer, Full Stack Developer y Consultor Tecnológico**. Utiliza una dirección visual editorial, sobria y monocromática. El proyecto fue desarrollado exclusivamente con HTML, CSS y JavaScript puro, sin frameworks ni backend.
 
 ## Las 6 features / coins implementadas
 

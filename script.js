@@ -8,8 +8,8 @@ const navAnchors = document.querySelectorAll(".nav-links a");
 
 // Restaura el tema guardado o respeta la preferencia del sistema.
 const savedTheme = localStorage.getItem("portfolio-theme");
-const systemPrefersLight = window.matchMedia("(prefers-color-scheme: light)").matches;
-const initialTheme = savedTheme || (systemPrefersLight ? "light" : "dark");
+// La identidad visual parte siempre en negro; el modo claro queda como feature opcional.
+const initialTheme = savedTheme || "dark";
 setTheme(initialTheme);
 
 function setTheme(theme) {
